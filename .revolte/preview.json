@@ -1,0 +1,4 @@
+{
+  "command": "npx -y serve -l tcp://0.0.0.0:4173 .",
+  "port": 4173
+}
